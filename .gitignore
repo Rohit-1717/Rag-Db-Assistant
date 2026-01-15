@@ -1,0 +1,101 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env/
+.env.*
+.venv/
+ENV/
+env/
+virtualenv/
+
+# =========================
+# Jupyter / IPython
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+scraper.log
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Playwright / Browser Data
+# =========================
+playwright/.cache/
+.ms-playwright/
+
+# =========================
+# MongoDB Dumps
+# =========================
+*.bson
+*.json.bak
+
+# =========================
+# Test / Temp
+# =========================
+tmp/
+temp/
+.cache/
+
+# =========================
+# Coverage / Reports
+# =========================
+htmlcov/
+.coverage
+coverage.xml
+
+# =========================
+# Node (if ever used)
+# =========================
+node_modules/
+
+# =========================
+# System Specific
+# =========================
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+# Secrets
+# =========================
+*.pem
+*.key
+*.crt
